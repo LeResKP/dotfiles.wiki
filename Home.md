@@ -1,12 +1,17 @@
-Welcome to the dotfiles wiki!
+# Computer installation
 
+## Fedora
 
-# Fedora installation
+### /etc/sudoers
+    echo "username ALL=(root) NOPASSWD: ALL" >> /etc/sudoers
 
-    dnf install vim tmux gnome-tweak-tool vim-enhanced
+### Git / vim / tmux
+    sudo dnf install git gitk vim vim-enhanced tmux
 
-sudo dnf install nginx
+### fedora settings
+    sudo dnf install gnome-tweak-tool
 
-sudo dnf install nodejs npm
-
-sudo npm install -g @angular/cli
+### Dev
+    sudo dnf install nginx
+    sudo dnf install nodejs npm
+    sudo npm install -g @angular/cli
