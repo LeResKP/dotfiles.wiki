@@ -13,6 +13,12 @@
     sudo dnf install nodejs npm
     sudo npm install -g @angular/cli
 
+### git-sh
+    git clone git://github.com/rtomayko/git-sh.git
+    cd git-sh
+    make
+    sudo make install
+
 ### gnome tweak tool
     sudo dnf install gnome-tweak-tool
 
