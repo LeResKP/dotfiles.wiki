@@ -9,6 +9,7 @@
     sudo dnf install git gitk vim vim-enhanced tmux
 
 ### Dev
+    sudo dnf install ack
     sudo dnf install nginx
     sudo dnf install nodejs npm
     sudo npm install -g @angular/cli
