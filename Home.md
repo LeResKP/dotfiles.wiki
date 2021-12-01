@@ -36,6 +36,10 @@
     gsettings set org.gnome.desktop.wm.preferences num-workspaces "4"
 
     # Switch workspace
+    # Find the existing mapping
+    gsettings list-recursively | grep '<Super>1'
+    # Disable switch to application
+    gsettings set org.gnome.shell.keybindings switch-to-application-1 []
     gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-1 "['<Super>1']"
     gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-2 "['<Super>2']"
     gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-3 "['<Super>3']"
